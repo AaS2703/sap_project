@@ -1,0 +1,3 @@
+ID,customerName,customerID,totalRiskValue,riskScore,status,priority
+7b5a5b5a-1234-4321-a123-123456789012,Global Trade Corp,CUST001,55000.00,85,Blocked,High
+8c6b6c6b-5678-8765-b456-654321098765,TechNova Solutions,CUST042,12000.50,40,Blocked,Medium
